@@ -2,7 +2,6 @@ title: "Your Blog"
 description: "Notes on technology, security, and systems."
 theme: minima
 
-author:
-  name: "Your Name"
+author: "afk"
 
 show_excerpts: true
