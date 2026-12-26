@@ -1,0 +1,8 @@
+title: "Your Blog"
+description: "Notes on technology, security, and systems."
+theme: minima
+
+author:
+  name: "Your Name"
+
+show_excerpts: true
